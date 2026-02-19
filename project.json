@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_presil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_04a_presil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 536023,
+  "files": [
+    "19.png",
+    "ajolote-resized.jpg",
+    "ajolote.mp3",
+    "anguila-resized.jpg",
+    "anguila.mp3",
+    "camaron-resized.jpg",
+    "camaron.mp3",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "pez-resized.jpg",
+    "pez.mp3",
+    "prelit_04a_presil.jclic",
+    "prelit_04a_presil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tiburon-resized.jpg",
+    "tiburon.mp3",
+    "tortuga-resized.jpg",
+    "tortuga.mp3"
+  ]
+}
